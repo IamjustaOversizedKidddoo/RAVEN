@@ -1,0 +1,1854 @@
+[
+  {
+    "name": "MailAccess",
+    "description": "High-throughput email OSINT investigation toolkit and domain-level mailbox harvesting engine.",
+    "category": "emails",
+    "secondary_categories": [
+      "reconnaissance",
+      "breach-intelligence",
+      "domains"
+    ],
+    "repository": "https://github.com/KatrielMoses/MailAccess",
+    "website": "https://mailaccess.pro",
+    "language": [
+      "Python",
+      "TypeScript"
+    ],
+    "interface": [
+      "CLI",
+      "Web"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "installation": "pip install mailaccess",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "email",
+      "email-osint",
+      "domain-harvesting",
+      "identity-graph",
+      "recon"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Trace individual email handles to uncover associated accounts and breach disclosures, or harvest employee email addresses across an entire corporate domain.",
+    "command_example": "mailaccess investigate target@example.com\n# Or harvest domain emails:\nmailaccess harvest-emails --domain target.com",
+    "about": "An open-source email intelligence engine that runs dozens of OSINT modules in parallel across breach databases, social networks, and DNS records to construct a unified identity graph with confidence scores.",
+    "who_can_use": "OSINT Investigators, Corporate Security Analysts, Fraud Examiners, and Penetration Testers."
+  },
+  {
+    "name": "TorBot",
+    "description": "Dark web OSINT crawler, hidden services mapper, and link tree visualizer for the Tor network.",
+    "category": "dark-web",
+    "secondary_categories": [
+      "visualization",
+      "search-engines",
+      "reconnaissance"
+    ],
+    "repository": "https://github.com/DedSecInside/TorBot",
+    "website": "",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Linux",
+      "macOS",
+      "Docker"
+    ],
+    "installation": "git clone https://github.com/DedSecInside/TorBot.git && cd TorBot && pip install -r requirements.txt",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-3.0",
+    "status": "Active",
+    "tags": [
+      "dark-web",
+      "tor",
+      "onion-crawler",
+      "hidden-services",
+      "threat-intelligence"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Verify if illicit marketplaces or leak sites are active, crawl dark web nodes recursively, and export relationship link trees for network graph analysis.",
+    "command_example": "python torbot -u http://<target-service>.onion --status\n# Recursive crawl and save link tree:\npython torbot -u http://<target-service>.onion --depth 2 --save json",
+    "about": "A specialized dark web OSINT crawler designed to safely navigate, index, and analyze .onion hidden services, tracking link graphs and verifying service uptime.",
+    "who_can_use": "Dark Web Threat Analysts, Cybercrime Investigators, Law Enforcement OSINT Teams, and CTI Researchers."
+  },
+  {
+    "name": "Horus",
+    "description": "Multi-purpose OSINT and digital forensics assistant for unified artifact investigation and data synthesis.",
+    "category": "investigation-frameworks",
+    "secondary_categories": [
+      "metadata",
+      "geolocation",
+      "reconnaissance"
+    ],
+    "repository": "https://github.com/6abd/horus",
+    "website": "",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "installation": "git clone https://github.com/6abd/horus.git && cd horus && pip install -r requirements.txt",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-3.0",
+    "status": "Active",
+    "tags": [
+      "osint-framework",
+      "forensics",
+      "steganography",
+      "investigation-assistant",
+      "recon"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Perform rapid multi-vector triage on unclassified indicators (handles, IP addresses, domains, files) from an interactive CLI before launching specialized heavyweight tools.",
+    "command_example": "python main.py --target \"identifier\" --module osint",
+    "about": "A unified Python OSINT and digital forensics assistant that combines indicator triage, metadata extraction, steganography checks, and encoding routines in a single shell.",
+    "who_can_use": "Incident Responders, OSINT Analysts, Forensics Investigators, and Security Researchers."
+  },
+  {
+    "name": "Security News Scraper",
+    "description": "Automated cybersecurity news aggregator, RSS harvester, and threat advisory scraper.",
+    "category": "news",
+    "secondary_categories": [
+      "threat-intelligence",
+      "automation"
+    ],
+    "repository": "https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/PROJECTS/intermediate/security-news-scraper",
+    "website": "",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "installation": "git clone https://github.com/CarterPerez-dev/Cybersecurity-Projects.git && cd Cybersecurity-Projects/PROJECTS/intermediate/security-news-scraper && go run main.go",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "news-scraper",
+      "threat-intelligence",
+      "cve-tracking",
+      "cybersecurity-news",
+      "rss-aggregation"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Run scheduled or on-demand sweeps across security news sites to generate structured feeds of zero-day exploits and trending CVE advisories for intelligence reports.",
+    "command_example": "go run main.go\n# Or build standalone binary:\ngo build -o news-scraper main.go && ./news-scraper",
+    "about": "A high-performance command-line scraper built in Go that automatically monitors, scrapes, and parses cybersecurity publications and vendor bulletins for CVE disclosures.",
+    "who_can_use": "Threat Intelligence Analysts, Security Operations (SOC) Teams, Vulnerability Managers, and Tech Journalists."
+  },
+  {
+    "name": "Steganography Multi-Tool",
+    "description": "Forensic image steganography analyzer and hidden payload detection utility.",
+    "category": "metadata",
+    "secondary_categories": [
+      "images",
+      "miscellaneous"
+    ],
+    "repository": "https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/PROJECTS/beginner/steganography-multi-tool",
+    "website": "",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "installation": "git clone https://github.com/CarterPerez-dev/Cybersecurity-Projects.git && cd Cybersecurity-Projects/PROJECTS/beginner/steganography-multi-tool && python -m venv venv && pip install -r requirements.txt",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "steganography",
+      "metadata",
+      "image-forensics",
+      "payload-extraction",
+      "forensic-analysis"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Inspect suspicious image files recovered during investigations for hidden data, or test covert communications channels in forensic exercises.",
+    "command_example": "python main.py --decode --image evidence.png\n# Encode message:\npython main.py --encode --image cover.png --output stego.png --message \"Secret\"",
+    "about": "A digital image forensics utility designed to detect, encode, and extract concealed textual data and binary streams using Least Significant Bit (LSB) manipulation.",
+    "who_can_use": "Digital Forensics Analysts, Incident Responders, Security Educators, and CTF Competitors."
+  },
+  {
+    "name": "Scapy",
+    "description": "Powerful interactive packet manipulation library and network reconnaissance engine.",
+    "category": "network",
+    "secondary_categories": [
+      "reconnaissance",
+      "infrastructure"
+    ],
+    "repository": "https://github.com/secdev/scapy",
+    "website": "https://scapy.net",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI",
+      "Library"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "installation": "pip install scapy",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-2.0",
+    "status": "Active",
+    "tags": [
+      "packet-manipulation",
+      "network-scanning",
+      "packet-crafting",
+      "sniffing",
+      "network-recon"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Construct custom network probes, audit firewall packet-filtering rules, trace complex network hops, or capture and dissect live promiscuous interface traffic.",
+    "command_example": "scapy\n# Example TCP SYN probe:\n>>> sr1(IP(dst=\"192.168.1.1\")/TCP(dport=80, flags=\"S\"), timeout=2)",
+    "about": "The premier Python interactive packet manipulation program capable of forging, decoding, transmitting, and dissecting raw network packets for hundreds of protocols.",
+    "who_can_use": "Network Engineers, Penetration Testers, Security Researchers, and Protocol Reverse Engineers."
+  },
+  {
+    "name": "Sniffnet",
+    "description": "Cross-platform application to monitor and analyze Internet network traffic comfortably and multilingually.",
+    "category": "network",
+    "secondary_categories": [
+      "visualization",
+      "infrastructure"
+    ],
+    "repository": "https://github.com/GyulyVGC/sniffnet",
+    "website": "https://sniffnet.net",
+    "language": [
+      "Rust"
+    ],
+    "interface": [
+      "GUI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "installation": "cargo install sniffnet",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "traffic-monitor",
+      "network-analysis",
+      "packet-sniffer",
+      "gui",
+      "network-telemetry"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Launch the GUI during investigations to audit outbound network connections from your lab workstation in real time, identify communicating country endpoints, and export pcaps.",
+    "command_example": "sniffnet",
+    "about": "A modern, cross-platform graphical network traffic monitor written in Rust that visualizes live bandwidth, connection channels, peer geographic locations, and autonomous systems.",
+    "who_can_use": "Security Analysts, System Administrators, Network Engineers, and Privacy-Conscious Investigators."
+  },
+  {
+    "name": "Rveng",
+    "description": "Advanced binary analysis and reverse engineering framework for executable inspection and disassembly.",
+    "category": "miscellaneous",
+    "secondary_categories": [
+      "metadata"
+    ],
+    "repository": "https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/PROJECTS/advanced/rveng",
+    "website": "",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows"
+    ],
+    "installation": "git clone https://github.com/CarterPerez-dev/Cybersecurity-Projects.git && cd Cybersecurity-Projects/PROJECTS/advanced/rveng && pip install -r requirements.txt",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "reverse-engineering",
+      "binary-analysis",
+      "disassembly",
+      "forensics",
+      "malware-analysis"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Disassemble unknown binary executables recovered during investigations, extract hardcoded C2 strings, and analyze import address tables (IAT) offline.",
+    "command_example": "python main.py --file target_sample.bin --disassemble\n# Inspect PE headers:\npython main.py --file target_sample.exe --headers",
+    "about": "An advanced binary analysis and reverse engineering framework designed to disassemble executable binaries, parse PE/ELF headers, and inspect function tables.",
+    "who_can_use": "Malware Analysts, Reverse Engineers, Forensics Specialists, and Security Students."
+  },
+  {
+    "name": "Containerlab",
+    "description": "Declarative container-based network lab orchestration system for simulating complex network topologies.",
+    "category": "infrastructure",
+    "secondary_categories": [
+      "automation",
+      "network"
+    ],
+    "repository": "https://github.com/srl-labs/containerlab",
+    "website": "https://containerlab.dev",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Linux",
+      "Docker"
+    ],
+    "installation": "bash -c \"$(curl -sL https://get.containerlab.dev)\"",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "BSD-3-Clause",
+    "status": "Active",
+    "tags": [
+      "lab-orchestration",
+      "network-topology",
+      "containers",
+      "docker",
+      "infrastructure-simulation"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Define target enterprise routing topologies in YAML and spin up simulated hardware appliances locally to validate routing paths and firewall policies harmlessly.",
+    "command_example": "sudo containerlab deploy --topo topology.clab.yml\n# Inspect running topology:\nsudo containerlab inspect --all",
+    "about": "A declarative CLI tool that launches containerized network routing topologies using Docker and Linux namespaces to simulate multi-vendor network hardware (Cisco, Arista, Nokia, FRR).",
+    "who_can_use": "Network Architects, Security Lab Builders, DevOps Engineers, and Red/Blue Teams."
+  },
+  {
+    "name": "System Design 101",
+    "description": "Comprehensive visual reference and deep-dive compendium for system architecture and large-scale infrastructure design.",
+    "category": "infrastructure",
+    "secondary_categories": [
+      "miscellaneous"
+    ],
+    "repository": "https://github.com/ByteByteGoHq/system-design-101",
+    "website": "https://bytebytego.com",
+    "language": [
+      "Markdown"
+    ],
+    "interface": [
+      "Web"
+    ],
+    "platform": [
+      "Cross-platform"
+    ],
+    "installation": "git clone https://github.com/ByteByteGoHq/system-design-101.git",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "system-design",
+      "architecture",
+      "distributed-systems",
+      "infrastructure-reference",
+      "learning"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Study visual blueprints of enterprise web infrastructure (OAuth flows, reverse proxy caching, cloud load balancing) to model target digital perimeters accurately.",
+    "command_example": "git clone https://github.com/ByteByteGoHq/system-design-101.git\ncd system-design-101",
+    "about": "A visual encyclopedia by ByteByteGo explaining the inner architecture of large-scale distributed systems, CDNs, microservices, load balancers, and database clusters.",
+    "who_can_use": "Security Architects, Infrastructure Analysts, Technical Investigators, and Systems Engineers."
+  },
+  {
+    "name": "Awesome Networking (Facyber)",
+    "description": "Curated list of essential computer networking resources, protocols, packet analysis tools, and RFCs.",
+    "category": "network",
+    "secondary_categories": [
+      "miscellaneous"
+    ],
+    "repository": "https://github.com/facyber/awesome-networking",
+    "website": "",
+    "language": [
+      "Markdown"
+    ],
+    "interface": [
+      "Web"
+    ],
+    "platform": [
+      "Cross-platform"
+    ],
+    "installation": "git clone https://github.com/facyber/awesome-networking.git",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "CC0-1.0",
+    "status": "Active",
+    "tags": [
+      "networking-reference",
+      "protocols",
+      "rfc",
+      "awesome-list",
+      "network-education"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Quickly look up protocol header structures, subnetting calculations, and standard networking RFCs when analyzing infrastructure and network telemetry.",
+    "command_example": "git clone https://github.com/facyber/awesome-networking.git",
+    "about": "A curated technical directory of computer networking fundamentals, protocol specifications, RFC standards, packet analysis methodologies, and network troubleshooting tools.",
+    "who_can_use": "Network Engineers, Infrastructure Analysts, Students, and Technical Intelligence Researchers."
+  },
+  {
+    "name": "Awesome Networking (Nyquist)",
+    "description": "Curated index of modern network engineering tools, libraries, BGP frameworks, and performance analyzers.",
+    "category": "network",
+    "secondary_categories": [
+      "miscellaneous"
+    ],
+    "repository": "https://github.com/nyquist/awesome-networking",
+    "website": "",
+    "language": [
+      "Markdown"
+    ],
+    "interface": [
+      "Web"
+    ],
+    "platform": [
+      "Cross-platform"
+    ],
+    "installation": "git clone https://github.com/nyquist/awesome-networking.git",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "network-engineering",
+      "bgp-routing",
+      "telemetry",
+      "libraries",
+      "awesome-list"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Locate carrier-grade routing tools, Looking Glass servers, and high-performance packet capture libraries when investigating autonomous system (ASN) perimeters.",
+    "command_example": "git clone https://github.com/nyquist/awesome-networking.git",
+    "about": "An advanced index of modern network engineering tools, high-speed packet capture engines (DPDK, XDP), BGP routing daemons, and internet-scale telemetry systems.",
+    "who_can_use": "Telecommunications Engineers, Cloud Architects, Internet Topology Researchers, and BGP Analysts."
+  },
+  {
+    "name": "Multiplayer Networking Resources",
+    "description": "Comprehensive technical index of real-time UDP network protocols, state synchronization, and packet architectures.",
+    "category": "miscellaneous",
+    "secondary_categories": [
+      "network"
+    ],
+    "repository": "https://github.com/0xFA11/MultiplayerNetworkingResources",
+    "website": "",
+    "language": [
+      "Markdown"
+    ],
+    "interface": [
+      "Web"
+    ],
+    "platform": [
+      "Cross-platform"
+    ],
+    "installation": "git clone https://github.com/0xFA11/MultiplayerNetworkingResources.git",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "udp-protocols",
+      "sockets",
+      "packet-sync",
+      "low-level-networking",
+      "network-architecture"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Reference low-level socket communication paradigms, lag compensation, and packet serialization when analyzing custom real-time network streams.",
+    "command_example": "git clone https://github.com/0xFA11/MultiplayerNetworkingResources.git",
+    "about": "A technical repository compiling architectures, whitepapers, and protocol implementations for real-time UDP communication, packet framing, and state replication.",
+    "who_can_use": "Network Protocol Reverse Engineers, Game Developers, IoT Engineers, and Security Researchers."
+  },
+  {
+    "name": "FaceCheck.ID",
+    "description": "AI-powered facial recognition search engine to find social media profiles, news articles, and web appearances by photo.",
+    "category": "images",
+    "secondary_categories": [
+      "people",
+      "social-media"
+    ],
+    "repository": "https://facecheck.id",
+    "website": "https://facecheck.id",
+    "language": [
+      "Python",
+      "Web"
+    ],
+    "interface": [
+      "Web",
+      "API"
+    ],
+    "platform": [
+      "Web",
+      "Cross-platform"
+    ],
+    "installation": "pip install facecheck",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "Proprietary / Free Web Tool",
+    "status": "Active",
+    "tags": [
+      "facial-recognition",
+      "reverse-image-search",
+      "face-search",
+      "identity-verification",
+      "photo-osint"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Upload an image containing an unidentified face to locate matching public profiles, social accounts, and public record appearances with biometric confidence rankings.",
+    "command_example": "# Access web interface directly:\n# Visit: https://facecheck.id\n\n# Or query via Python API wrapper:\npip install requests\n# Upload image and search biometric face matches",
+    "about": "An AI-powered facial recognition search platform indexing faces from public websites, social media platforms, news articles, video thumbnails, and public mugshot registries.",
+    "who_can_use": "Private Investigators, Cyber Threat Researchers, Due Diligence Analysts, and Anti-Scam Verification Specialists."
+  },
+  {
+    "name": "Robin",
+    "description": "AI-powered dark web OSINT investigation tool utilizing LLMs for query refinement, intelligent filtering, and onion summarization.",
+    "category": "dark-web",
+    "secondary_categories": [
+      "search-engines",
+      "reconnaissance",
+      "threat-intelligence"
+    ],
+    "repository": "https://github.com/apurvsinghgautam/robin",
+    "website": "",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI",
+      "Web"
+    ],
+    "platform": [
+      "Linux",
+      "Docker",
+      "macOS"
+    ],
+    "installation": "docker pull apurvsg/robin:latest",
+    "requires_api_key": true,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "dark-web",
+      "ai-osint",
+      "llm",
+      "tor",
+      "onion-search",
+      "threat-intelligence"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Query dark web search engines using plain language; Robin refines the search with underground jargon, retrieves live onion links, and outputs AI-synthesized briefings.",
+    "command_example": "# Run Web UI mode via Docker (requires running Tor daemon):\ndocker run -d -p 5000:5000 --env-file .env apurvsg/robin:latest\n\n# Or CLI investigation:\npython robin.py --query \"target company credentials\" --llm gpt-4",
+    "about": "An AI-augmented dark web intelligence tool that pairs Tor search engines with Large Language Models (LLMs) to automatically optimize query syntax, filter noise, and summarize findings.",
+    "who_can_use": "Threat Intelligence Teams, SOC Analysts, Brand Protection Investigators, and Red Teams."
+  },
+  {
+    "name": "Airplanes.live",
+    "description": "Community-driven, unfiltered live ADS-B flight tracking platform providing global aircraft telemetry and route histories.",
+    "category": "aviation",
+    "secondary_categories": [
+      "maps",
+      "geolocation"
+    ],
+    "repository": "https://airplanes.live",
+    "website": "https://airplanes.live",
+    "language": [
+      "Web",
+      "API"
+    ],
+    "interface": [
+      "Web",
+      "API"
+    ],
+    "platform": [
+      "Web",
+      "Cross-platform"
+    ],
+    "installation": "curl -s https://api.airplanes.live/v2/point/0/0/250",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "Community Open Data / GPL",
+    "status": "Active",
+    "tags": [
+      "aviation",
+      "flight-tracking",
+      "ads-b",
+      "radar",
+      "aircraft-telemetry",
+      "flight-osint"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Track state VIP transports, military aircraft, and corporate jets by registration or ICAO hex code without censorship, or query the live REST API for regional airframes.",
+    "command_example": "# Access web radar: https://airplanes.live\n\n# Query aircraft by ICAO hex code:\ncurl -s \"https://api.airplanes.live/v2/hex/a1b2c3\" | jq .",
+    "about": "An open, unfiltered flight tracking service powered by a global volunteer ADS-B radio network that provides raw, uncensored telemetry for civil and military aircraft worldwide.",
+    "who_can_use": "Aviation OSINT Researchers, Investigative Journalists, Geopolitical Analysts, and Defense Observers."
+  },
+  {
+    "name": "TruffleHog",
+    "description": "High-performance secrets scanner for finding and verifying leaked credentials, private keys, and API tokens across git history, filesystems, and cloud endpoints.",
+    "category": "reconnaissance",
+    "secondary_categories": [
+      "automation",
+      "infrastructure",
+      "breach-intelligence"
+    ],
+    "repository": "https://github.com/trufflesecurity/trufflehog",
+    "website": "https://trufflesecurity.com/trufflehog",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "installation": "curl -sSfL https://raw.githubusercontent.com/trufflesecurity/trufflehog/main/scripts/install.sh | sh -s -- -b /usr/local/bin",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "AGPL-3.0",
+    "status": "Active",
+    "tags": [
+      "secret-scanning",
+      "credential-discovery",
+      "api-keys",
+      "git-recon",
+      "attack-surface"
+    ],
+    "added_date": "2026-09-26",
+    "last_verified": "2026-09-26",
+    "how_to_use": "Scan target organization code repositories and cloud buckets to uncover accidentally exposed credentials and verify active permissions without manual testing.",
+    "command_example": "# Scan a public git repository for exposed secrets:\ntrufflehog git https://github.com/target/repo.git\n\n# Scan an entire GitHub organization:\ntrufflehog github --org=targetorg",
+    "about": "A high-speed security scanner that detects secrets, private keys, passwords, and API tokens across git histories, filesystems, and S3 buckets, actively verifying if they are live.",
+    "who_can_use": "AppSec Engineers, External Attack Surface Analysts, Red Teamers, and Penetration Testers."
+  },
+  {
+    "name": "HackingTool",
+    "description": "All-in-one offensive security toolkit for Linux providing a unified menu-driven interface to install, manage, and launch over 70 penetration testing and hacking utilities.",
+    "category": "investigation-frameworks",
+    "secondary_categories": [
+      "reconnaissance",
+      "miscellaneous"
+    ],
+    "repository": "https://github.com/Z4nzu/hackingtool",
+    "website": "",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Linux"
+    ],
+    "installation": "git clone https://github.com/Z4nzu/hackingtool.git && cd hackingtool && sudo bash install.sh",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "all-in-one",
+      "penetration-testing",
+      "hacking-toolkit",
+      "offensive-security",
+      "tool-launcher"
+    ],
+    "added_date": "2026-09-29",
+    "last_verified": "2026-09-29",
+    "how_to_use": "Deploy on a Kali or Parrot OS lab machine and launch the interactive menu to install and run any of 70+ tools across categories including information gathering, phishing, exploitation, payload creation, and post-exploitation.",
+    "command_example": "sudo hackingtool\n# Or run from source:\nsudo python3 hackingtool.py",
+    "about": "A comprehensive Linux-based offensive security framework that consolidates installation and execution of over 70 penetration testing tools into a single interactive menu-driven CLI covering the full attacker kill chain.",
+    "who_can_use": "Penetration Testers, Red Team Operators, CTF Competitors, and Offensive Security Students."
+  },
+  {
+    "name": "Ahmia",
+    "description": "Clearnet and Tor-accessible search engine for indexing, discovering, and querying .onion hidden services on the Tor network.",
+    "category": "dark-web",
+    "secondary_categories": [
+      "search-engines",
+      "reconnaissance"
+    ],
+    "repository": "https://github.com/ahmia/ahmia-site",
+    "website": "https://ahmia.fi",
+    "language": [
+      "Python",
+      "Django",
+      "Scrapy"
+    ],
+    "interface": [
+      "Web",
+      "CLI"
+    ],
+    "platform": [
+      "Linux",
+      "Docker",
+      "Web"
+    ],
+    "installation": "git clone https://github.com/ahmia/ahmia-site.git && cd ahmia-site && pip install -r requirements.txt && python manage.py migrate && python manage.py runserver",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "dark-web",
+      "tor",
+      "onion-search",
+      "hidden-services",
+      "search-engine"
+    ],
+    "added_date": "2026-09-29",
+    "last_verified": "2026-09-29",
+    "how_to_use": "Search ahmia.fi directly on the clearnet for .onion keywords, use the Tor .onion mirror for anonymized queries, or self-host the full stack (site + crawler + index) for a private dark web search platform.",
+    "command_example": "# Public clearnet search (no install):\ncurl \"https://ahmia.fi/search/?q=target+keyword\"\n\n# Self-hosted Django instance:\npython manage.py runserver\n# Visit: http://127.0.0.1:8000/search/?q=your+query",
+    "about": "An open-source search engine built for the Tor network that crawls, indexes, and filters .onion hidden services, accessible via clearnet at ahmia.fi or through a dedicated .onion mirror.",
+    "who_can_use": "Threat Intelligence Analysts, Dark Web Researchers, Law Enforcement OSINT Teams, and Cybercrime Investigators."
+  },
+  {
+    "name": "EmailOSINT",
+    "description": "Multi-source email address intelligence tool for querying breach databases, social platform presence, and public records tied to a target email account.",
+    "category": "emails",
+    "secondary_categories": [
+      "breach-intelligence",
+      "reconnaissance"
+    ],
+    "repository": "https://github.com/krishpranav/emailosint",
+    "website": "https://emailosint.org",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "installation": "git clone https://github.com/krishpranav/emailosint.git && cd emailosint && pip install -r requirements.txt",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "email-osint",
+      "breach-check",
+      "social-presence",
+      "email-footprinting",
+      "identity-recon"
+    ],
+    "added_date": "2026-09-29",
+    "last_verified": "2026-09-29",
+    "how_to_use": "Run against a target email address to enumerate associated social media accounts, check breach database exposure, and map the email's digital footprint across public web registries.",
+    "command_example": "python3 emailosint.py -e target@example.com\n# Check social platforms only:\npython3 emailosint.py -e target@example.com --social\n# Breach check only:\npython3 emailosint.py -e target@example.com --breach",
+    "about": "A Python CLI tool that aggregates intelligence about a target email address from multiple public sources simultaneously \u2014 breach databases, social platforms, and open web registries \u2014 delivering a consolidated digital footprint report.",
+    "who_can_use": "OSINT Investigators, Fraud Examiners, Threat Intelligence Analysts, and Security Researchers."
+  },
+  {
+    "name": "Sherlock",
+    "description": "Hunt a username across 400+ social networks and report confirmed accounts.",
+    "category": "usernames",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/sherlock-project/sherlock",
+    "installation": "pipx install sherlock-project",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "username",
+      "social",
+      "account-enumeration"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "command_example": "sherlock johndoe",
+    "how_to_use": "Enumerate a target handle across hundreds of sites to map their online footprint."
+  },
+  {
+    "name": "Maigret",
+    "description": "Collect a dossier on a username from thousands of sites, with profile parsing.",
+    "category": "usernames",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/soxoj/maigret",
+    "installation": "pip install maigret",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "username",
+      "social",
+      "dossier"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "people",
+      "social-media"
+    ],
+    "command_example": "maigret johndoe"
+  },
+  {
+    "name": "holehe",
+    "description": "Check if an email is registered on 120+ sites via password-reset/registration oracles.",
+    "category": "emails",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/megadose/holehe",
+    "installation": "pip install holehe",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-3.0",
+    "status": "Active",
+    "tags": [
+      "email",
+      "account-discovery",
+      "oracle"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "breach-intelligence",
+      "people"
+    ],
+    "command_example": "holehe target@example.com"
+  },
+  {
+    "name": "theHarvester",
+    "description": "Gather emails, subdomains, hosts and names from public sources and search engines.",
+    "category": "emails",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/laramies/theHarvester",
+    "installation": "pip install theHarvester",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-2.0",
+    "status": "Active",
+    "tags": [
+      "email",
+      "subdomains",
+      "recon",
+      "api-keys-optional"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "domains",
+      "reconnaissance"
+    ],
+    "command_example": "theHarvester -d example.com -b all"
+  },
+  {
+    "name": "OWASP Amass",
+    "description": "In-depth attack-surface mapping and asset discovery via passive & active DNS.",
+    "category": "domains",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/owasp-amass/amass",
+    "installation": "go install github.com/owasp-amass/amass/v4/...@master",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "Apache-2.0",
+    "status": "Active",
+    "tags": [
+      "domain",
+      "subdomains",
+      "dns",
+      "asm",
+      "api-keys-optional"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "subdomains",
+      "dns",
+      "reconnaissance"
+    ],
+    "command_example": "amass enum -d example.com"
+  },
+  {
+    "name": "dnsx",
+    "description": "Fast, multi-purpose DNS toolkit for running resolvers and probing records at scale.",
+    "category": "dns",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/projectdiscovery/dnsx",
+    "installation": "go install github.com/projectdiscovery/dnsx/cmd/dnsx@latest",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "dns",
+      "resolver",
+      "records"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "subdomains"
+    ],
+    "command_example": "dnsx -l hosts.txt -resp"
+  },
+  {
+    "name": "DNSRecon",
+    "description": "DNS enumeration: records, zone transfers, brute force, reverse lookups and cache snooping.",
+    "category": "dns",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/darkoperator/dnsrecon",
+    "installation": "pip install dnsrecon",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-2.0",
+    "status": "Active",
+    "tags": [
+      "dns",
+      "enumeration",
+      "zone-transfer"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "domains"
+    ],
+    "command_example": "dnsrecon -d example.com"
+  },
+  {
+    "name": "subfinder",
+    "description": "Passive subdomain discovery aggregating dozens of online sources.",
+    "category": "subdomains",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/projectdiscovery/subfinder",
+    "installation": "go install github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "subdomains",
+      "passive",
+      "asm",
+      "api-keys-optional"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "dns",
+      "reconnaissance"
+    ],
+    "command_example": "subfinder -d example.com"
+  },
+  {
+    "name": "assetfinder",
+    "description": "Find domains and subdomains related to a target from several passive sources.",
+    "category": "subdomains",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/tomnomnom/assetfinder",
+    "installation": "go install github.com/tomnomnom/assetfinder@latest",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "subdomains",
+      "passive"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "command_example": "assetfinder --subs-only example.com"
+  },
+  {
+    "name": "Findomain",
+    "description": "Cross-platform subdomain enumerator built for speed, using CT logs and APIs.",
+    "category": "subdomains",
+    "language": [
+      "Rust"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/Findomain/Findomain",
+    "installation": "cargo install findomain",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-3.0",
+    "status": "Active",
+    "tags": [
+      "subdomains",
+      "ct-logs",
+      "fast"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "command_example": "findomain -t example.com"
+  },
+  {
+    "name": "httpx",
+    "description": "Fast HTTP probing: status, titles, tech, TLS and more across host lists.",
+    "category": "websites",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/projectdiscovery/httpx",
+    "installation": "go install github.com/projectdiscovery/httpx/cmd/httpx@latest",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "http",
+      "probe",
+      "web",
+      "tech-detect"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "reconnaissance"
+    ],
+    "command_example": "httpx -l hosts.txt -title -tech-detect"
+  },
+  {
+    "name": "WhatWeb",
+    "description": "Fingerprint web technologies, CMS, frameworks, servers and versions.",
+    "category": "websites",
+    "language": [
+      "Ruby"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/urbanadventurer/WhatWeb",
+    "installation": "gem install whatweb",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-2.0",
+    "status": "Active",
+    "tags": [
+      "web",
+      "fingerprint",
+      "cms",
+      "tech-detect"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "command_example": "whatweb example.com"
+  },
+  {
+    "name": "Instaloader",
+    "description": "Download and inspect public Instagram profiles, posts, stories and metadata.",
+    "category": "social-media",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/instaloader/instaloader",
+    "installation": "pip install instaloader",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "instagram",
+      "social",
+      "scraping"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "command_example": "instaloader profile <username>"
+  },
+  {
+    "name": "snscrape",
+    "description": "Scrape social networks (X/Twitter, Reddit, Telegram, etc.) without API keys.",
+    "category": "social-media",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI",
+      "Library"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/JustAnotherArchivist/snscrape",
+    "installation": "pip install snscrape",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-3.0",
+    "status": "Active",
+    "tags": [
+      "social",
+      "scraping",
+      "twitter",
+      "reddit"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "command_example": "snscrape twitter-user <username>"
+  },
+  {
+    "name": "h8mail",
+    "description": "Hunt breached passwords and exposure for an email across local and online sources.",
+    "category": "breach-intelligence",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/khast3x/h8mail",
+    "installation": "pip install h8mail",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "BSD-3-Clause",
+    "status": "Active",
+    "tags": [
+      "breach",
+      "email",
+      "credentials",
+      "api-keys-optional"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "emails"
+    ],
+    "command_example": "h8mail -t target@example.com"
+  },
+  {
+    "name": "PhoneInfoga",
+    "description": "OSINT framework for phone numbers: carrier, line type, footprint and dorking.",
+    "category": "phone-numbers",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI",
+      "Web"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/sundowndev/phoneinfoga",
+    "installation": "bash <(curl -sSL https://raw.githubusercontent.com/sundowndev/phoneinfoga/master/support/scripts/install)",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-3.0",
+    "status": "Active",
+    "tags": [
+      "phone",
+      "carrier",
+      "footprint"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "command_example": "phoneinfoga scan -n \"+14155552671\""
+  },
+  {
+    "name": "waybackurls",
+    "description": "Pull every URL the Wayback Machine knows for a domain.",
+    "category": "archives",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/tomnomnom/waybackurls",
+    "installation": "go install github.com/tomnomnom/waybackurls@latest",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "wayback",
+      "urls",
+      "historical"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "reconnaissance"
+    ],
+    "command_example": "waybackurls example.com"
+  },
+  {
+    "name": "gau",
+    "description": "Fetch known URLs from Wayback, Common Crawl, OTX and URLScan for a domain.",
+    "category": "archives",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/lc/gau",
+    "installation": "go install github.com/lc/gau/v2/cmd/gau@latest",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "wayback",
+      "commoncrawl",
+      "urls"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "reconnaissance"
+    ],
+    "command_example": "gau example.com"
+  },
+  {
+    "name": "pagodo",
+    "description": "Automate Google dorking (GHDB) to find exposed files and pages passively.",
+    "category": "search-engines",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/opsdisk/pagodo",
+    "installation": "git clone https://github.com/opsdisk/pagodo.git",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-3.0",
+    "status": "Active",
+    "tags": [
+      "google-dorking",
+      "ghdb",
+      "exposure"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "reconnaissance"
+    ],
+    "command_example": "python3 pagodo.py -d example.com -g dorks.txt"
+  },
+  {
+    "name": "Photon",
+    "description": "Fast web crawler for OSINT: harvests URLs, params, secrets, files and intel.",
+    "category": "reconnaissance",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/s0md3v/Photon",
+    "installation": "git clone https://github.com/s0md3v/Photon.git",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-3.0",
+    "status": "Active",
+    "tags": [
+      "crawler",
+      "recon",
+      "urls",
+      "secrets"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "websites",
+      "archives"
+    ],
+    "command_example": "python3 photon.py -u https://example.com"
+  },
+  {
+    "name": "SpiderFoot",
+    "description": "Automated OSINT with 200+ modules correlating emails, domains, IPs, people and more.",
+    "category": "investigation-frameworks",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI",
+      "Web"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/smicallef/spiderfoot",
+    "installation": "pip install spiderfoot",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "automation",
+      "correlation",
+      "framework",
+      "api-keys-optional"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "automation",
+      "reconnaissance",
+      "threat-intelligence"
+    ],
+    "command_example": "sf.py -s example.com -o json"
+  },
+  {
+    "name": "Recon-ng",
+    "description": "Modular recon framework with a Metasploit-style workflow and marketplace modules.",
+    "category": "investigation-frameworks",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/lanmaster53/recon-ng",
+    "installation": "git clone https://github.com/lanmaster53/recon-ng.git",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-3.0",
+    "status": "Active",
+    "tags": [
+      "framework",
+      "modular",
+      "recon",
+      "api-keys-optional"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "reconnaissance",
+      "automation"
+    ],
+    "command_example": "./recon-ng"
+  },
+  {
+    "name": "Maltego",
+    "description": "Graph-based link analysis to map relationships between people, domains, infra and more.",
+    "category": "visualization",
+    "language": [
+      "Java"
+    ],
+    "interface": [
+      "GUI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://www.maltego.com/",
+    "installation": "Download from https://www.maltego.com/downloads/",
+    "requires_api_key": false,
+    "requires_authentication": true,
+    "paid_dependencies": true,
+    "license": "Proprietary (Community Edition free)",
+    "status": "Active",
+    "tags": [
+      "link-analysis",
+      "graph",
+      "transforms"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "investigation-frameworks",
+      "people"
+    ],
+    "website": "https://www.maltego.com/"
+  },
+  {
+    "name": "Nmap",
+    "description": "The de-facto network mapper: host discovery, port scanning, service/OS detection, NSE.",
+    "category": "network",
+    "language": [
+      "C"
+    ],
+    "interface": [
+      "CLI",
+      "GUI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/nmap/nmap",
+    "installation": "apt install nmap",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "Nmap Public Source License",
+    "status": "Active",
+    "tags": [
+      "port-scan",
+      "network",
+      "service-detection",
+      "nse"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "infrastructure",
+      "reconnaissance"
+    ],
+    "command_example": "nmap -sV -sC target"
+  },
+  {
+    "name": "Shodan CLI",
+    "description": "Query Shodan's internet-wide scan data for hosts, ports, banners and exposures.",
+    "category": "infrastructure",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/achillean/shodan-python",
+    "installation": "pip install shodan",
+    "requires_api_key": true,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "MIT",
+    "status": "Active",
+    "tags": [
+      "shodan",
+      "internet-scan",
+      "exposure"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "network",
+      "reconnaissance"
+    ],
+    "command_example": "shodan host 1.1.1.1"
+  },
+  {
+    "name": "ExifTool",
+    "description": "Read, write and analyse metadata (EXIF/IPTC/XMP/GPS) in images, docs and media.",
+    "category": "metadata",
+    "language": [
+      "Perl"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/exiftool/exiftool",
+    "installation": "apt install libimage-exiftool-perl",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "Perl Artistic / GPL",
+    "status": "Active",
+    "tags": [
+      "metadata",
+      "exif",
+      "gps",
+      "forensics"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "images",
+      "documents"
+    ],
+    "command_example": "exiftool photo.jpg"
+  },
+  {
+    "name": "Metagoofil",
+    "description": "Harvest public documents for a domain and extract their metadata (users, paths, software).",
+    "category": "documents",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/laramies/metagoofil",
+    "installation": "git clone https://github.com/laramies/metagoofil.git",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-2.0",
+    "status": "Active",
+    "tags": [
+      "documents",
+      "metadata",
+      "harvesting"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "metadata",
+      "emails"
+    ],
+    "command_example": "metagoofil -d example.com -t pdf,docx"
+  },
+  {
+    "name": "OnionScan",
+    "description": "Scan Tor hidden services for operational-security leaks and correlating fingerprints.",
+    "category": "dark-web",
+    "language": [
+      "Go"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/s-rah/onionscan",
+    "installation": "go install github.com/s-rah/onionscan@latest",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "See repository",
+    "status": "Maintenance",
+    "tags": [
+      "tor",
+      "hidden-service",
+      "opsec"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "command_example": "onionscan example.onion"
+  },
+  {
+    "name": "Harpoon",
+    "description": "CLI for threat-intel OSINT: pivot across IOCs via many provider plugins.",
+    "category": "threat-intelligence",
+    "language": [
+      "Python"
+    ],
+    "interface": [
+      "CLI"
+    ],
+    "platform": [
+      "Cross-platform",
+      "Linux",
+      "Windows",
+      "macOS"
+    ],
+    "repository": "https://github.com/Te-k/harpoon",
+    "installation": "pip install git+https://github.com/Te-k/harpoon",
+    "requires_api_key": false,
+    "requires_authentication": false,
+    "paid_dependencies": false,
+    "license": "GPL-3.0",
+    "status": "Active",
+    "tags": [
+      "threat-intel",
+      "ioc",
+      "pivoting",
+      "api-keys-optional"
+    ],
+    "added_date": "2026-12-12",
+    "last_verified": "2026-12-12",
+    "secondary_categories": [
+      "automation"
+    ],
+    "command_example": "harpoon ip 1.1.1.1"
+  }
+]
